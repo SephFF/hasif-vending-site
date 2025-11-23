@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>HASIF Vending – QR Pay Snack Machine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.5;margin:0;color:#111}
+    header,section,footer{max-width:900px;margin:auto;padding:24px}
+    header{background:#0f172a;color:#fff}
+    h1{margin:0 0 8px}
+    a.button{display:inline-block;padding:10px 16px;border-radius:8px;border:1px solid #0f172a;text-decoration:none}
+    .card{border:1px solid #e5e7eb;border-radius:12px;padding:16px;margin:12px 0;background:#fff}
+    small{color:#475569}
+    footer{font-size:14px;color:#334155}
+  </style>
+</head>
+<body>
+<header>
+  <h1>HASIF Vending</h1>
+  <p>Portable vending machine with QR payment (Stripe). Dispenses a snack immediately after payment is confirmed.</p>
+</header>
+
+<section>
+  <h2>Product</h2>
+  <div class="card">
+    <p><strong>Snack (single item): RM3.00</strong></p>
+    <p>How it works: scan the QR, pay via card on Stripe Checkout, and the machine dispenses the snack automatically.</p>
+    <p><a class="button" href="https://buy.stripe.com/test_9B6aEYdmE1tZavY9V5bAs02" target="_blank">Pay (Test Mode)</a></p>
+    <small>Note: This Payment Link is for demonstration/testing only.</small>
+  </div>
+
+  <h2>Fulfilment</h2>
+  <p>On successful payment, the controller receives a secure event (webhook) and triggers the motor to dispense exactly one snack. An IR drop sensor confirms the item fell.</p>
+
+  <h2>Support</h2>
+  <p>Email: <a href="mailto:hasif@example.com">hasif@example.com</a> • Phone/WhatsApp: +60 XXX-XXXXXXX</p>
+
+  <h2>Refund Policy</h2>
+  <p>If payment succeeds but the snack is not dispensed (jam or empty slot), contact us within 24 hours with your receipt. We will re-vend on the spot or issue a refund.</p>
+
+  <h2>Privacy</h2>
+  <p>Payments are processed by Stripe. We don’t collect or store card details. We keep basic transaction logs (time, status) to troubleshoot vending issues.</p>
+
+  <h2>About</h2>
+  <p>University FYP prototype. Location: Melaka, Malaysia.</p>
+</section>
+
+<footer>
+  <p>© 2025 HASIF Vending • Powered by Stripe Checkout</p>
+</footer>
+</body>
+</html>
